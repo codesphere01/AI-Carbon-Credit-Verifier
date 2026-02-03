@@ -21,3 +21,4 @@ uvicorn app:app --reload
 python init_db.py
 
 
+pip install pyjwt

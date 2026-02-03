@@ -1,7 +1,7 @@
 {
-  "name": "try-sol",
+  "name": "CarbonMarketplace.sol",
   "version": "1.0.0",
-  "description": "Hardhat project for try.sol",
+  "description": "Hardhat project for CarbonMarketplace.sol",
   "type": "commonjs",
   "scripts": {
     "compile": "npx hardhat compile",
